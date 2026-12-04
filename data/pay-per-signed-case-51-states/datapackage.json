@@ -1,0 +1,41 @@
+{
+  "profile": "tabular-data-package",
+  "name": "pay-per-signed-case-51-states",
+  "title": "51-Jurisdiction Cost Per Signed PI Case & State Bar Lead-Broker Legality Matrix (2026)",
+  "description": "All 50 US states and DC cross-joining primary-source bar advertising/referral rules against pay-per-signed-retainer lead brokers and flat-fee owned marketing tiers.",
+  "version": "1.0.0",
+  "created": "2026-12-03",
+  "homepage": "https://probativegrowth.com/research/cost-per-signed-case-by-state/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Probative Growth",
+      "role": "publisher",
+      "path": "https://probativegrowth.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cost-per-signed-pi-case-51-states",
+      "path": "cost-per-signed-pi-case-51-states.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:70699772ad1adde61071cc36ccdd37583b4daf7386cd545327f42c68b3cb927a"
+    },
+    {
+      "name": "cost-per-signed-pi-case-51-states-json",
+      "path": "cost-per-signed-pi-case-51-states.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "hash": "sha256:3e0b010c9e247ce921caf310785ce95e189e5dbbcc6c43ec5e398919354ac819"
+    }
+  ]
+}

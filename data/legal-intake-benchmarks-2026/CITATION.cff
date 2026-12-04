@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Legal Intake Speed-to-Lead & Cost-Per-Accepted-Case Benchmarks (2026)"
+type: dataset
+authors:
+  - name: "Probative Growth"
+    website: "https://probativegrowth.com/"
+abstract: "Verified legal intake phone-answer and speed-to-lead benchmarks paired with Cost-Per-Accepted-Case (CPAC) scenarios."
+license: CC-BY-4.0
+url: "https://probativegrowth.com/research/legal-intake-conversion-benchmarks/"
+repository-code: "https://github.com/ops864/legal-marketing-data"
+date-released: "2026-12-03"
+version: "1.0.0"
+doi: "10.5281/zenodo.24809900"

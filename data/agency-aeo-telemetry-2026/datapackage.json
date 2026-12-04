@@ -1,0 +1,41 @@
+{
+  "profile": "tabular-data-package",
+  "name": "agency-aeo-telemetry-2026",
+  "title": "Legal Marketing Agency & PI Lead Broker AEO/MCP Readiness Telemetry (2026)",
+  "description": "Objective live HTTP/TLS telemetry measuring robots.txt AI-bot access, llms.txt, Accept: text/markdown, MCP discovery, Official MCP Registry listings, Spanish twins, and Dataset JSON-LD across 60 legal marketing vendors.",
+  "version": "1.0.0",
+  "created": "2026-12-03",
+  "homepage": "https://probativegrowth.com/research/legal-marketing-agency-ai-visibility-2026/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Probative Growth",
+      "role": "publisher",
+      "path": "https://probativegrowth.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "legal-marketing-agency-aeo-telemetry-2026",
+      "path": "legal-marketing-agency-aeo-telemetry-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:246dbc4201be9a9d9395ee214cf96dca2feba9e69b46f2402ca462ccc273b49d"
+    },
+    {
+      "name": "legal-marketing-agency-aeo-telemetry-2026-json",
+      "path": "legal-marketing-agency-aeo-telemetry-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "hash": "sha256:6033c164e9937c8f09399b596044dca2f9e976c02b4f4c96953c4ce51e0c88c1"
+    }
+  ]
+}

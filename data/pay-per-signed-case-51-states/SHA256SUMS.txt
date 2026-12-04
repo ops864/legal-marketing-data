@@ -1,0 +1,5 @@
+6e8e01e3db2f2db281926935d9fc3a18cada0b35cddee8c112b20c657c675750  CITATION.cff
+c2c3fdf97f4903c5bf008297414a3404518a8e63e02ccc205c56f665c003895f  README.md
+70699772ad1adde61071cc36ccdd37583b4daf7386cd545327f42c68b3cb927a  cost-per-signed-pi-case-51-states.csv
+3e0b010c9e247ce921caf310785ce95e189e5dbbcc6c43ec5e398919354ac819  cost-per-signed-pi-case-51-states.json
+7e6fd4a18bc70254292cd1d383c2d8eadf9baa4a75556e6ba770664bcb6b6150  datapackage.json

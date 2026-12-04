@@ -1,0 +1,41 @@
+{
+  "profile": "tabular-data-package",
+  "name": "vendor-pricing-2026",
+  "title": "Legal Marketing Agency & PI Lead Broker Pricing Transparency Dataset (2026)",
+  "description": "60 legal marketing agencies and personal injury lead brokers audited for public pricing disclosure, contract terms, and client asset ownership as of 2026-12-03.",
+  "version": "1.0.0",
+  "created": "2026-12-03",
+  "homepage": "https://probativegrowth.com/vendors/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Probative Growth",
+      "role": "publisher",
+      "path": "https://probativegrowth.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "legal-marketing-and-lead-vendor-prices-2026",
+      "path": "legal-marketing-and-lead-vendor-prices-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:eb653ac3a7a462da29760bc7ec99e51095dc9b4bc3a3ffb9415e87d76f61a876"
+    },
+    {
+      "name": "legal-marketing-and-lead-vendor-prices-2026-json",
+      "path": "legal-marketing-and-lead-vendor-prices-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "hash": "sha256:4c28be1a130f6ddc0f1e6bccbd783f70f6054ea94a2b9a8f4528d84ad0fd08cc"
+    }
+  ]
+}

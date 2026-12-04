@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "51-Jurisdiction Cost Per Signed PI Case & State Bar Lead-Broker Legality Matrix (2026)"
+type: dataset
+authors:
+  - name: "Probative Growth"
+    website: "https://probativegrowth.com/"
+abstract: "51-jurisdiction matrix pairing primary-source state bar advertising and referral rules with pay-per-signed-case restrictions and flat-fee owned marketing pricing tiers."
+license: CC-BY-4.0
+url: "https://probativegrowth.com/research/cost-per-signed-case-by-state/"
+repository-code: "https://github.com/ops864/legal-marketing-data"
+date-released: "2026-12-03"
+version: "1.0.0"
+doi: "10.5281/zenodo.24809900"

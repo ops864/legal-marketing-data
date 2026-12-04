@@ -1,0 +1,41 @@
+{
+  "profile": "tabular-data-package",
+  "name": "owned-vs-broker-economics-2026",
+  "title": "Owned Law-Firm Acquisition vs. Purchased PI Retainer Lead Brokers Benchmark Model (2026)",
+  "description": "Illustrative side-by-side cost-per-signed-case and break-even signing-rate scenarios across $10K-$250K/mo budgets comparing flat-fee owned acquisition against $3,300 midpoint brokered retainers.",
+  "version": "1.0.0",
+  "created": "2026-12-03",
+  "homepage": "https://probativegrowth.com/research/owned-acquisition-vs-lead-brokers/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Probative Growth",
+      "role": "publisher",
+      "path": "https://probativegrowth.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "owned-vs-broker-benchmarks",
+      "path": "owned-vs-broker-benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:d0dd8dfb7d668f5c88f60a405cccac43fddc3658338f9d8a21e5381f87f99359"
+    },
+    {
+      "name": "owned-vs-broker-benchmarks-json",
+      "path": "owned-vs-broker-benchmarks.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "hash": "sha256:979c6932b54e2c7f2e99843031ef6552b1da926f852819252a88b5e893b7d05e"
+    }
+  ]
+}

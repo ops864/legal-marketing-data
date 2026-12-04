@@ -1,0 +1,5 @@
+481222ecde90eaced28eeffbd3676bb3e3ee5c182b9cb0f60c3ae6a59d8e8214  CITATION.cff
+60715626ffb71291c3d76cf8f9d64d7741db770fad4c341e3feb4617a0d5c946  README.md
+f3bcbdb67ddd1d859a443e2f6b402701caa6384a3f935d024d2ed1efb21d3de3  datapackage.json
+eb653ac3a7a462da29760bc7ec99e51095dc9b4bc3a3ffb9415e87d76f61a876  legal-marketing-and-lead-vendor-prices-2026.csv
+4c28be1a130f6ddc0f1e6bccbd783f70f6054ea94a2b9a8f4528d84ad0fd08cc  legal-marketing-and-lead-vendor-prices-2026.json

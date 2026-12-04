@@ -1,0 +1,87 @@
+{
+  "dataset_name": "Spanish (es-US) vs. English Personal Injury Website & Acquisition Gap Telemetry (2026)",
+  "publisher": "Probative Growth",
+  "license": "CC-BY-4.0",
+  "verified_date": "2026-12-03",
+  "primary_corpus_doi": "10.5281/zenodo.24098530",
+  "measured_corpus_rows": [
+    {
+      "record_type": "measured_corpus",
+      "jurisdiction": "US",
+      "jurisdiction_name": "United States",
+      "audited_sites_n": 44118,
+      "spanish_checked_n": 42840,
+      "zero_spanish_pct": 87.7,
+      "own_spanish_pages_pct": 7.6,
+      "faqpage_schema_pct": 15.6,
+      "allows_all_8_ai_crawlers_pct": 97.8,
+      "source_citation": "Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530)",
+      "last_checked": "2026-11-06"
+    },
+    {
+      "record_type": "measured_corpus",
+      "jurisdiction": "CA",
+      "jurisdiction_name": "California",
+      "audited_sites_n": 7258,
+      "spanish_checked_n": 7012,
+      "zero_spanish_pct": 83.4,
+      "own_spanish_pages_pct": 10.1,
+      "faqpage_schema_pct": 16.3,
+      "allows_all_8_ai_crawlers_pct": 97.8,
+      "source_citation": "Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530)",
+      "last_checked": "2026-11-06"
+    },
+    {
+      "record_type": "measured_corpus",
+      "jurisdiction": "FL",
+      "jurisdiction_name": "Florida",
+      "audited_sites_n": 4882,
+      "spanish_checked_n": 4664,
+      "zero_spanish_pct": 81.0,
+      "own_spanish_pages_pct": 12.9,
+      "faqpage_schema_pct": 17.6,
+      "allows_all_8_ai_crawlers_pct": 97.8,
+      "source_citation": "Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530)",
+      "last_checked": "2026-11-06"
+    },
+    {
+      "record_type": "measured_corpus",
+      "jurisdiction": "TX",
+      "jurisdiction_name": "Texas",
+      "audited_sites_n": 4270,
+      "spanish_checked_n": 4116,
+      "zero_spanish_pct": 82.1,
+      "own_spanish_pages_pct": 11.2,
+      "faqpage_schema_pct": 16.7,
+      "allows_all_8_ai_crawlers_pct": 97.5,
+      "source_citation": "Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530)",
+      "last_checked": "2026-11-06"
+    },
+    {
+      "record_type": "measured_corpus",
+      "jurisdiction": "NY",
+      "jurisdiction_name": "New York",
+      "audited_sites_n": 3207,
+      "spanish_checked_n": 3097,
+      "zero_spanish_pct": 88.1,
+      "own_spanish_pages_pct": 6.7,
+      "faqpage_schema_pct": 13.6,
+      "allows_all_8_ai_crawlers_pct": 97.9,
+      "source_citation": "Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530)",
+      "last_checked": "2026-11-06"
+    },
+    {
+      "record_type": "measured_corpus",
+      "jurisdiction": "IL",
+      "jurisdiction_name": "Illinois",
+      "audited_sites_n": 1720,
+      "spanish_checked_n": 1653,
+      "zero_spanish_pct": 90.2,
+      "own_spanish_pages_pct": 6.4,
+      "faqpage_schema_pct": 14.1,
+      "allows_all_8_ai_crawlers_pct": 98.5,
+      "source_citation": "Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530)",
+      "last_checked": "2026-11-06"
+    }
+  ]
+}

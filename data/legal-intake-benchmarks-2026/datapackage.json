@@ -1,0 +1,41 @@
+{
+  "profile": "tabular-data-package",
+  "name": "legal-intake-benchmarks-2026",
+  "title": "Legal Intake Speed-to-Lead & Cost-Per-Accepted-Case Benchmarks (2026)",
+  "description": "Primary-source legal intake phone-answer, speed-to-lead, and after-hours benchmarks paired with illustrative Cost-Per-Accepted-Case (CPAC) scenarios.",
+  "version": "1.0.0",
+  "created": "2026-12-03",
+  "homepage": "https://probativegrowth.com/research/legal-intake-conversion-benchmarks/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Probative Growth",
+      "role": "publisher",
+      "path": "https://probativegrowth.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "legal-intake-conversion-benchmarks-2026",
+      "path": "legal-intake-conversion-benchmarks-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:d04cd59c7451c0e78e3c059f6b9603cef20e874208f2f525fa15bc565a61e8c2"
+    },
+    {
+      "name": "legal-intake-conversion-benchmarks-2026-json",
+      "path": "legal-intake-conversion-benchmarks-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "hash": "sha256:82b2fed58e03ce062b8f653ca7fedeb03cb202c7d66590c4caab5b8b949dd0be"
+    }
+  ]
+}

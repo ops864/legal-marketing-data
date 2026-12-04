@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Spanish (es-US) vs. English Personal Injury Market Gap Telemetry (2026)"
+type: dataset
+authors:
+  - name: "Probative Growth"
+    website: "https://probativegrowth.com/"
+abstract: "Measured Spanish-language coverage across 42,840 audited US law-firm websites showing 87.7% have zero Spanish pages or widgets."
+license: CC-BY-4.0
+url: "https://probativegrowth.com/research/spanish-vs-english-pi-acquisition/"
+repository-code: "https://github.com/ops864/legal-marketing-data"
+date-released: "2026-12-03"
+version: "1.0.0"
+doi: "10.5281/zenodo.24809900"

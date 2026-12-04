@@ -1,0 +1,12 @@
+market_tier,package_key,package_name,monthly_media_spend_usd,spend_band,probative_monthly_fee_usd,total_monthly_budget_usd,assumed_blended_cpl_usd,assumed_lead_to_sign_pct,monthly_leads,probative_signed_cases,probative_cost_per_signed_case_usd,broker_gross_price_usd,broker_gross_signed_cases,broker_drop_friction_pct,broker_cost_per_accepted_case_usd,broker_accepted_cases,savings_per_signed_case_gross_usd,savings_per_accepted_case_usd,more_cases_pct_gross,breakeven_sign_rate_gross_pct
+major_5m_statewide,google_seo,Google + SEO,10000,C1,10750,20750,350,20.0,28.57,5.71,3631.25,3300,6.29,10.0,3666.67,5.66,-331.25,35.42,-9.1,22.0
+major_5m_statewide,search,Search,10000,C1,3750,13750,350,20.0,28.57,5.71,2406.25,3300,4.17,10.0,3666.67,3.75,893.75,1260.42,37.1,14.6
+major_5m_statewide,google_seo,Google + SEO,25000,C2,11500,36500,350,20.0,71.43,14.29,2555.00,3300,11.06,10.0,3666.67,9.95,745.00,1111.67,29.2,15.5
+major_5m_statewide,google_seo,Google + SEO,50000,C3,12500,62500,350,20.0,142.86,28.57,2187.50,3300,18.94,10.0,3666.67,17.05,1112.50,1479.17,50.9,13.3
+major_5m_statewide,google_seo,Google + SEO,100000,C4,13500,113500,350,20.0,285.71,57.14,1986.25,3300,34.39,10.0,3666.67,30.95,1313.75,1680.42,66.1,12.0
+major_5m_statewide,google_seo,Google + SEO,250000,C5+,17000,267000,350,20.0,714.29,142.86,1869.00,3300,80.91,10.0,3666.67,72.82,1431.00,1797.67,76.6,11.3
+metro_1m_5m,google_seo,Google + SEO,10000,C1,8750,18750,350,20.0,28.57,5.71,3281.25,3300,5.68,10.0,3666.67,5.11,18.75,385.42,0.6,19.9
+metro_1m_5m,google_seo,Google + SEO,25000,C2,9500,34500,350,20.0,71.43,14.29,2415.00,3300,10.45,10.0,3666.67,9.41,885.00,1251.67,36.6,14.6
+metro_1m_5m,google_seo,Google + SEO,50000,C3,10500,60500,350,20.0,142.86,28.57,2117.50,3300,18.33,10.0,3666.67,16.50,1182.50,1549.17,55.8,12.8
+metro_1m_5m,google_seo,Google + SEO,100000,C4,11500,111500,350,20.0,285.71,57.14,1951.25,3300,33.79,10.0,3666.67,30.41,1348.75,1715.42,69.1,11.8
+metro_1m_5m,google_seo,Google + SEO,250000,C5+,15000,265000,350,20.0,714.29,142.86,1855.00,3300,80.30,10.0,3666.67,72.27,1445.00,1811.67,77.9,11.2

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Owned Law-Firm Acquisition vs. Purchased PI Retainer Lead Brokers Benchmark Model (2026)"
+type: dataset
+authors:
+  - name: "Probative Growth"
+    website: "https://probativegrowth.com/"
+abstract: "Transparent side-by-side cost-per-signed-case, break-even signing rate, and 12-month owned-asset comparison across $10K-$250K/mo budgets."
+license: CC-BY-4.0
+url: "https://probativegrowth.com/research/owned-acquisition-vs-lead-brokers/"
+repository-code: "https://github.com/ops864/legal-marketing-data"
+date-released: "2026-12-03"
+version: "1.0.0"
+doi: "10.5281/zenodo.24809900"

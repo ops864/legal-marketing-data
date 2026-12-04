@@ -1,0 +1,41 @@
+{
+  "profile": "tabular-data-package",
+  "name": "spanish-vs-english-pi-2026",
+  "title": "Spanish (es-US) vs. English Personal Injury Market Gap Telemetry (2026)",
+  "description": "Measured Spanish-language coverage across 42,840 audited US law-firm websites (national + CA, FL, TX, NY, IL priority states).",
+  "version": "1.0.0",
+  "created": "2026-12-03",
+  "homepage": "https://probativegrowth.com/research/spanish-vs-english-pi-acquisition/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Probative Growth",
+      "role": "publisher",
+      "path": "https://probativegrowth.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "spanish-vs-english-pi-acquisition-2026",
+      "path": "spanish-vs-english-pi-acquisition-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:ec7331b54c7c86a53d2f79ebf4f425fd9d82b4b383292aca2153bded977b3cd3"
+    },
+    {
+      "name": "spanish-vs-english-pi-acquisition-2026-json",
+      "path": "spanish-vs-english-pi-acquisition-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "hash": "sha256:40c015951d578d9e3ccbdabf7c8c5e022ec7e638a2eb3e62b2604cd76a249fd4"
+    }
+  ]
+}

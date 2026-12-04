@@ -1,0 +1,7 @@
+record_type,jurisdiction,jurisdiction_name,audited_sites_n,spanish_checked_n,zero_spanish_pct,own_spanish_pages_pct,faqpage_schema_pct,allows_all_8_ai_crawlers_pct,source_citation,last_checked
+measured_corpus,US,United States,44118,42840,87.7,7.6,15.6,97.8,Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530),2026-11-06
+measured_corpus,CA,California,7258,7012,83.4,10.1,16.3,97.8,Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530),2026-11-06
+measured_corpus,FL,Florida,4882,4664,81.0,12.9,17.6,97.8,Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530),2026-11-06
+measured_corpus,TX,Texas,4270,4116,82.1,11.2,16.7,97.5,Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530),2026-11-06
+measured_corpus,NY,New York,3207,3097,88.1,6.7,13.6,97.9,Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530),2026-11-06
+measured_corpus,IL,Illinois,1720,1653,90.2,6.4,14.1,98.5,Probative Growth Benchmark Round 2026-11-06 (DOI 10.5281/zenodo.24098530),2026-11-06
