@@ -1,4 +1,6 @@
 # Legal-marketing open data
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ops864-legal-marketing-data-280c9442/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ops864-legal-marketing-data-280c9442)
+
 
 Published by [Probative Growth](https://probativegrowth.com/), a marketing agency for US law firms (SEO and ads, at published monthly prices). Prices: [probativegrowth.com/pricing](https://probativegrowth.com/pricing/) · About: [probativegrowth.com/about](https://probativegrowth.com/about/)
 
